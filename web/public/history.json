@@ -1,5 +1,17 @@
 [
   {
+    "asof": "2026-11-27",
+    "status": "PENDING",
+    "action": "CASH",
+    "target": "SHY",
+    "lev": 3.0,
+    "cash_ticker": "SHY",
+    "pending_for": "2026-11-30",
+    "entry_price": null,
+    "stop_price": null,
+    "reason": "No entry candidates this week."
+  },
+  {
     "asof": "2026-11-20",
     "status": "PENDING",
     "action": "CASH",
@@ -661,17 +673,5 @@
     "take_profit": null,
     "valid_until": "2026-06-01",
     "updated_at": "2026-05-31T22:13:45"
-  },
-  {
-    "asof": "2026-05-22",
-    "status": "PENDING",
-    "action": "CASH",
-    "target": "SHY",
-    "lev": 3.0,
-    "cash_ticker": "SHY",
-    "pending_for": "2026-05-25",
-    "entry_price": null,
-    "stop_price": null,
-    "reason": "No entry candidates this week."
   }
 ]
