@@ -1,12 +1,15 @@
 {
   "asof": "2026-12-04",
-  "status": "PENDING",
-  "action": "BUY",
+  "status": "IN_POSITION",
+  "action": "HOLD",
   "target": "VT",
   "lev": 3.0,
   "cash_ticker": "SHY",
   "pending_for": "2026-12-07",
-  "entry_price": null,
+  "entry_price": 151.8603678314209,
   "stop_price": 150.39999389648438,
-  "reason": "Entry detected (picked by RISK_ADJ)."
+  "reason": "Filled at open. (2026-12-07T02:33:10)",
+  "take_profit": null,
+  "valid_until": "2026-12-07",
+  "updated_at": "2026-12-07T02:33:10"
 }
