@@ -12,6 +12,21 @@
     "reason": "Entry detected (picked by RISK_ADJ)."
   },
   {
+    "asof": "2026-12-25",
+    "status": "IN_POSITION",
+    "action": "HOLD",
+    "target": "QQQ",
+    "lev": 3.0,
+    "cash_ticker": "SHY",
+    "pending_for": "2026-12-28",
+    "entry_price": 679.1857977905273,
+    "stop_price": 663.3599853515625,
+    "reason": "Filled at open. (2026-12-28T01:05:39)",
+    "take_profit": null,
+    "valid_until": "2026-12-28",
+    "updated_at": "2026-12-28T01:05:39"
+  },
+  {
     "asof": "2026-12-18",
     "status": "PENDING",
     "action": "CASH",
@@ -658,20 +673,5 @@
     "entry_price": null,
     "stop_price": 174.97000122070312,
     "reason": "Entry detected (picked by RISK_ADJ)."
-  },
-  {
-    "asof": "2026-06-26",
-    "status": "IN_POSITION",
-    "action": "HOLD",
-    "target": "IBB",
-    "lev": 3.0,
-    "cash_ticker": "SHY",
-    "pending_for": "2026-06-29",
-    "entry_price": 183.85677132568358,
-    "stop_price": 174.97000122070312,
-    "reason": "Filled at open. (2026-06-28T22:14:29)",
-    "take_profit": null,
-    "valid_until": "2026-06-29",
-    "updated_at": "2026-06-28T22:14:29"
   }
 ]
