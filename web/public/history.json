@@ -1,5 +1,17 @@
 [
   {
+    "asof": "2027-01-01",
+    "status": "PENDING",
+    "action": "CASH",
+    "target": "SHY",
+    "lev": 3.0,
+    "cash_ticker": "SHY",
+    "pending_for": "2027-01-04",
+    "entry_price": null,
+    "stop_price": null,
+    "reason": "No entry candidates this week."
+  },
+  {
     "asof": "2026-12-25",
     "status": "PENDING",
     "action": "BUY",
@@ -661,17 +673,5 @@
     "take_profit": null,
     "valid_until": "2026-07-06",
     "updated_at": "2026-07-05T22:13:10"
-  },
-  {
-    "asof": "2026-06-26",
-    "status": "PENDING",
-    "action": "BUY",
-    "target": "IBB",
-    "lev": 3.0,
-    "cash_ticker": "SHY",
-    "pending_for": "2026-06-29",
-    "entry_price": null,
-    "stop_price": 174.97000122070312,
-    "reason": "Entry detected (picked by RISK_ADJ)."
   }
 ]
